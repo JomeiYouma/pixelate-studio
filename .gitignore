@@ -5,3 +5,7 @@ dist-ssr
 .vercel
 .DS_Store
 npm-debug.log*
+*.tsbuildinfo
+
+# Local tool settings
+.claude/
