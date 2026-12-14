@@ -11,19 +11,19 @@ Load an image, pixelate it over a grid of a chosen resolution, edit it cell-by-c
 
 ## Features
 
-- 🖼️ **Load images** — drag & drop, file picker, or paste from the clipboard
-- 🔳 **Grid pixelation** — pick the output resolution (8–256 px wide); aspect ratio is preserved
-- 🎨 **Colour quantization** — optional retro palette reduction (2–32 levels per channel)
-- ✂️ **Editing tools**
+- **Load images** — drag & drop, file picker, or paste from the clipboard
+- **Grid pixelation** — pick the output resolution (8–256 px wide); aspect ratio is preserved
+- **Colour quantization** — optional retro palette reduction (2–32 levels per channel)
+- **Editing tools**
   - **Erase / Restore** brush (adjustable size) to paint cells transparent and back
   - **Magic erase** — flood-fill contiguous similar cells (tolerance slider)
   - **Drop colour** — remove every cell of a similar colour in one click
-- 🏁 **Grid overlay** for precise editing
-- ⬇️ **Transparent PNG export** at 1×–16× (crisp nearest-neighbour upscaling)
-- ✨ Animated particle background, glassmorphism UI, fully responsive
-- 🔒 Everything runs in the browser — images never leave the device
+- **Grid overlay** for precise editing
+- **Transparent PNG export** at 1×–16× (crisp nearest-neighbour upscaling)
+- Animated particle background, glassmorphism UI, fully responsive
+- Everything runs in the browser — images never leave the device
 
-## Develop
+## Run locally
 
 ```bash
 npm install
@@ -32,19 +32,16 @@ npm run build    # type-check + production build into dist/
 npm run preview  # preview the production build
 ```
 
-## Deploy to Vercel
+## Deployment
 
-This is a static Vite app — Vercel detects it automatically.
-
-```bash
-npm i -g vercel
-vercel            # preview deploy
-vercel --prod     # production deploy
-```
-
-Or push to GitHub and "Import Project" on [vercel.com](https://vercel.com) — the included
-`vercel.json` sets the framework, build command (`npm run build`) and output dir (`dist`).
+Static Vite app deployed on Vercel through its Git integration: every push to
+`main` goes to production. The included `vercel.json` sets the framework, the
+build command (`npm run build`) and the output directory (`dist`).
 
 ## Stack
 
 React 18 · TypeScript · Vite · HTML5 Canvas · zero runtime UI dependencies.
+
+## Context
+
+Personal project.
